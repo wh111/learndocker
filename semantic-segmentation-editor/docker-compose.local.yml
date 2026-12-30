@@ -1,0 +1,27 @@
+version: '3'
+
+services:
+  app:
+    image: dmandrioli/semantic-segmentation-editor
+    volumes:
+      - "${SSE_IMAGES}:/root/sse-images:rw"
+      - "${SSE_INTERNAL}:/root/sse-internal:rw"
+    ports:
+      - '8092:3000'
+    depends_on:
+      - mongo
+    environment:
+      ROOT_URL: ${APP_ROOT_URL:-http://localhost:8092}
+      MONGO_URL: mongodb://mongo:27017/meteor
+      PORT: 3000
+      METEOR_SETTINGS: ${METEOR_SETTINGS}
+
+  mongo:
+    image: mongo:4.4
+    command:
+      - --storageEngine=wiredTiger
+    volumes:
+      - sse-mongo-data:/data/db
+
+volumes:
+  sse-mongo-data:

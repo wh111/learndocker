@@ -1,0 +1,3008 @@
+{
+    "sheetsById": {
+        "LandingOrb": {
+            "staticOverrides": {
+                "byObject": {
+                    "Cameras \/ Camera 1": {
+                        "enableLookAt": false,
+                        "transforms": {
+                            "position": {
+                                "x": 0,
+                                "z": 16.599999999999987,
+                                "y": 3.1000000000000014
+                            }
+                        }
+                    },
+                    "Landing Orb": {
+                        "uniforms": {
+                            "uColorFresnelAmount": 3.400000000000001,
+                            "uAmbientColor": {
+                                "r": 1,
+                                "g": 0.6274509803921569,
+                                "b": 0.4666666666666667,
+                                "a": 1
+                            },
+                            "uFresnelColor": {
+                                "r": 0.9607843137254902,
+                                "g": 0.8980392156862745,
+                                "b": 0.8862745098039215,
+                                "a": 1
+                            },
+                            "uColorFresnelFalloff": 1.5100000000000005,
+                            "uLightPosition": {
+                                "x": -12,
+                                "y": 16,
+                                "z": 53
+                            },
+                            "uCloudsColor": {
+                                "r": 0.8588235294117647,
+                                "g": 0.06274509803921569,
+                                "b": 0.06274509803921569,
+                                "a": 1
+                            },
+                            "uShininess": 74,
+                            "uSpecularIntensity": 0.18999999999999984,
+                            "uLightIntensity": 0.9499999999999996,
+                            "uLightColor": {
+                                "r": 0.9058823529411765,
+                                "g": 0.7098039215686275,
+                                "b": 0.4196078431372549,
+                                "a": 1
+                            },
+                            "uOpacity": 0.95,
+                            "uLightIntensity2": 0.9200000000000004,
+                            "uSpecularIntensity2": 0.6799999999999992,
+                            "uLightColor2": {
+                                "r": 0.7215686274509804,
+                                "g": 0.1803921568627451,
+                                "b": 0.3176470588235294,
+                                "a": 1
+                            },
+                            "uLightPosition2": {
+                                "x": 18.000000000000007,
+                                "y": -6.700000000000017,
+                                "z": 22.000000000000057
+                            },
+                            "uOpacityFresnelFalloff": 1.980000000000002,
+                            "uOpacityFresnelOffset": 0.025000000000000112,
+                            "uOpacityFresnelAmount": 1.3699999999999974,
+                            "uDebugClouds": false,
+                            "uCloudNoiseScale": {
+                                "x": 2.5,
+                                "y": 2.5,
+                                "z": 2.5
+                            },
+                            "uCloudsSmoothstep": {
+                                "y": 0.9199999999999999,
+                                "x": 0.36000000000000015
+                            },
+                            "uCloudNoiseSpeed": 0.4199999999999998
+                        },
+                        "material": {
+                            "transparent": true,
+                            "depthWrite": true
+                        },
+                        "visible": true
+                    },
+                    "LandingOrbParticles": {
+                        "material": {
+                            "depthTest": true,
+                            "transparent": false
+                        },
+                        "simulation": {
+                            "uniforms": {
+                                "uCurlSize": 0.2799999999999992,
+                                "uCurlNoiseSpeed": 3.6600000000000037,
+                                "uCurlStrength": 0.08700000000000001,
+                                "uLerpSpeed": 0.20399999999999982,
+                                "uCurl": true,
+                                "uRadius": 2.95,
+                                "uFriction": 0,
+                                "uDecay": 0.37399999999999944,
+                                "uShapeThreshold": 0.25,
+                                "uAmplitude": {
+                                    "x": 0.1350000000000001,
+                                    "y": 0.12099999999999991
+                                },
+                                "uRoughness": 0.650000000000011,
+                                "uDetail": 0.5,
+                                "uFrequency": {
+                                    "x": 7.580000000000001,
+                                    "y": 9.64
+                                },
+                                "uCurlNoisePersistence": 0.16700000000000043,
+                                "uNoiseTranslation": {
+                                    "x": 105.12000000000008,
+                                    "y": 104.0200000000002,
+                                    "z": 97.25999999999998
+                                },
+                                "uDecay2": 0.3960000000000003,
+                                "uLerpSpeed2": 0.3840000000000002,
+                                "uFluidStrength": 0.1
+                            }
+                        },
+                        "visible": true,
+                        "uniforms": {
+                            "uParticleSize": 0.35,
+                            "uAmbientColor1": {
+                                "r": 0.30980392156862746,
+                                "g": 0.1803921568627451,
+                                "b": 0.17254901960784313,
+                                "a": 1
+                            },
+                            "uAmbientColor2": {
+                                "r": 0.4666666666666667,
+                                "g": 0.32941176470588235,
+                                "b": 0.19607843137254902,
+                                "a": 1
+                            },
+                            "uBaseColor": {
+                                "r": 0.8666666666666667,
+                                "g": 0.2980392156862745,
+                                "b": 0.2980392156862745,
+                                "a": 1
+                            },
+                            "uBaseColor2": {
+                                "r": 1,
+                                "g": 0.5843137254901961,
+                                "b": 0.3215686274509804,
+                                "a": 1
+                            },
+                            "uEdgeColor1": {
+                                "r": 0.9882352941176471,
+                                "g": 0.6078431372549019,
+                                "b": 0.49411764705882355,
+                                "a": 1
+                            },
+                            "uEdgeColor2": {
+                                "r": 1,
+                                "g": 0.7450980392156863,
+                                "b": 0.5333333333333333,
+                                "a": 1
+                            },
+                            "uRandomHighlightSelect": 0.98,
+                            "uRandomHighlightBaseColor": {
+                                "r": 1,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                            },
+                            "uBloomColor1": {
+                                "r": 0.9529411764705882,
+                                "g": 0.6666666666666666,
+                                "b": 0.6352941176470588,
+                                "a": 1
+                            },
+                            "uBloomColor2": {
+                                "r": 0.9607843137254902,
+                                "g": 0.7372549019607844,
+                                "b": 0.6274509803921569,
+                                "a": 1
+                            },
+                            "uSunDistanceColorStep": 9.929999999999692,
+                            "uShininess": 83,
+                            "uLightIntensity": 1.4900000000000004,
+                            "uSpecularIntensity": 0.64,
+                            "uLightColor": {
+                                "r": 1,
+                                "g": 0.9058823529411765,
+                                "b": 0.8705882352941177,
+                                "a": 1
+                            },
+                            "uLightColor2": {
+                                "r": 1,
+                                "g": 0.9137254901960784,
+                                "b": 0.8392156862745098,
+                                "a": 1
+                            },
+                            "uSpecularIntensity2": 2,
+                            "uCloudsFadeIntensity": 2.800000000000005,
+                            "uEdgeColorStop": {
+                                "x": 1.9299999999999962,
+                                "y": 2.8899999999999904
+                            },
+                            "uScaleRange": {
+                                "y": 1.2
+                            },
+                            "uRandomHighlightColor": {
+                                "x": 10,
+                                "y": 1.57,
+                                "z": 1.3100000000000005
+                            },
+                            "uBrightColorPick": {
+                                "x": 0.13,
+                                "y": 0.16
+                            },
+                            "uDistanceFadeNearFar": {
+                                "x": 18.180000000000096,
+                                "y": 19.529999999999873
+                            }
+                        }
+                    },
+                    "Cameras \/ Settings": {
+                        "cameraPivotStrength": 0,
+                        "cameraPivotOffset": 18,
+                        "cameraPivotAngle": {
+                            "x": 0.21700000000000014,
+                            "y": 0.11799999999999988
+                        },
+                        "cameraYTranslate": 0
+                    },
+                    "Post FX": {
+                        "vignette": {
+                            "enabled": false
+                        },
+                        "bloom": {
+                            "enabled": true,
+                            "strength": 0.32999999999999985,
+                            "radius": 0
+                        },
+                        "bloomPassColor": {
+                            "enabled": false,
+                            "threshold": 1.345999999999997,
+                            "strength": 1.2799999999999994,
+                            "radius": 0.5400000000000003
+                        },
+                        "noise": {
+                            "strength": 0.23
+                        }
+                    },
+                    "Background": {
+                        "uniforms": {
+                            "uColor2": {
+                                "r": 0.8235294117647058,
+                                "g": 0.6823529411764706,
+                                "b": 0.2549019607843137,
+                                "a": 1
+                            },
+                            "uColor3": {
+                                "r": 0.9803921568627451,
+                                "g": 0.9568627450980393,
+                                "b": 0.788235294117647,
+                                "a": 1
+                            },
+                            "uColor2Brightness": 1,
+                            "uColor1": {
+                                "r": 1,
+                                "g": 0.3137254901960784,
+                                "b": 0.3137254901960784,
+                                "a": 1
+                            },
+                            "uScale1": 1.8800000000000008,
+                            "uOffset2": {
+                                "x": -0.5100000000000005,
+                                "y": -0.27000000000000035
+                            },
+                            "uOffset1": {
+                                "x": -3.66000000000001,
+                                "y": -0.3999999999999997
+                            },
+                            "uScale2": 1.4400000000000004
+                        },
+                        "visible": true,
+                        "material": {
+                            "transparent": true,
+                            "depthTest": true
+                        }
+                    },
+                    "Global Uniforms": {
+                        "uniforms": {
+                            "uLightPosition": {
+                                "x": -37,
+                                "y": 23,
+                                "z": 91
+                            },
+                            "uLightPosition2": {
+                                "x": 102,
+                                "y": 3,
+                                "z": 84
+                            }
+                        }
+                    },
+                    "Sun and Shadow": {
+                        "sunPosition": {
+                            "x": 4.2,
+                            "y": 5.799999999999996,
+                            "z": 6.00000000000003
+                        },
+                        "dirLight2position": {
+                            "x": -10.000000000000005,
+                            "y": 1.1999999999999993,
+                            "z": -0.1999999999999064
+                        },
+                        "shadowIntensity": 0.6300000000000001,
+                        "shadowCamera": {
+                            "far": 13.799999999999947,
+                            "top": 3.7000000000000006,
+                            "bottom": -2.9000000000000012,
+                            "left": -4.200000000000013,
+                            "right": 3.200000000000005,
+                            "near": 5.500000000000009
+                        },
+                        "shadowColor": {
+                            "r": 0.17647058823529413,
+                            "g": 0.0196078431372549,
+                            "b": 0.15294117647058825,
+                            "a": 1
+                        },
+                        "shadowColor2": {
+                            "r": 0.36470588235294116,
+                            "g": 0.16862745098039217,
+                            "b": 0.07058823529411765,
+                            "a": 1
+                        }
+                    },
+                    "LandingOrbFlareParticles": {
+                        "material": {
+                            "transparent": true,
+                            "blending": "2",
+                            "depthWrite": true,
+                            "depthTest": true
+                        },
+                        "simulation": {
+                            "uniforms": {
+                                "uDecay": 0.131,
+                                "uLerpSpeed": 0.15699999999999986,
+                                "uFluidStrength": 0.03
+                            }
+                        },
+                        "visible": true,
+                        "uniforms": {
+                            "uParticleSize": 0.3,
+                            "uColor": {
+                                "r": 1,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                            },
+                            "uScaleRange": {
+                                "y": 1.2
+                            },
+                            "uCenterFade": {
+                                "x": 3,
+                                "y": 3.3
+                            },
+                            "uBloomColor": {
+                                "x": 0.5399999999999996,
+                                "y": 0.9299999999999997,
+                                "z": 0.94
+                            }
+                        }
+                    },
+                    "Fluid Sim": {
+                        "simulation": {
+                            "mouseRadius": 0.1,
+                            "pressure": 0.9883000000000002,
+                            "curlStrength": 0.3675000000000004,
+                            "dissipation": 0.034999999999999615,
+                            "clearValue": 0,
+                            "viscosity": 0.484126984126984
+                        },
+                        "fluid": {
+                            "forceClamp": 20,
+                            "force": 5
+                        }
+                    }
+                }
+            },
+            "sequence": {
+                "subUnitsPerUnit": 30,
+                "length": 10,
+                "type": "PositionalSequence",
+                "tracksByObject": {
+                    "Landing Orb": {
+                        "trackData": {},
+                        "trackIdByPropPath": {}
+                    }
+                }
+            }
+        },
+        "CryptoOrb": {
+            "staticOverrides": {
+                "byObject": {
+                    "Cameras \/ Camera 1": {
+                        "transforms": {
+                            "position": {
+                                "z": 17.31000000000005,
+                                "x": -2.1899999999999977
+                            }
+                        },
+                        "enableLookAt": false
+                    },
+                    "Background": {
+                        "color": {
+                            "r": 0.9215686274509803,
+                            "g": 0.9294117647058824,
+                            "b": 0.9294117647058824,
+                            "a": 1
+                        },
+                        "uniforms": {
+                            "uColor2": {
+                                "r": 0.9254901960784314,
+                                "g": 0.5568627450980392,
+                                "b": 0.4392156862745098,
+                                "a": 1
+                            },
+                            "uColor1": {
+                                "r": 0.47058823529411764,
+                                "g": 0.03529411764705882,
+                                "b": 0.6,
+                                "a": 1
+                            },
+                            "uColor3": {
+                                "r": 1,
+                                "g": 0.9921568627450981,
+                                "b": 0.9686274509803922,
+                                "a": 1
+                            },
+                            "uOffset": {
+                                "x": 0.00999999999999994,
+                                "y": -6.938893903907228e-18
+                            },
+                            "uGradientMidPoint": 0.3900000000000001,
+                            "uColor1Brightness": 1,
+                            "uColor2Brightness": 1,
+                            "uScale1": 2.0599999999999983,
+                            "uScale2": 1.379999999999989,
+                            "uOffset1": {
+                                "x": 5.989999999999967,
+                                "y": -4.529999999999993,
+                                "z": -2.569999999999993
+                            },
+                            "uOffset2": {
+                                "x": -2.4599999999999835,
+                                "y": -3.4199999999999897,
+                                "z": 2.65999999999999
+                            },
+                            "uScale3": 1.4800000000000069,
+                            "uOffset3": {
+                                "x": 0.23000000000000026
+                            },
+                            "uColor4": {
+                                "r": 0.7450980392156863,
+                                "g": 0.8941176470588236,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uColor4BlendEnd": 0.7299999999999998,
+                            "uColor4BlendStart": 0.18999999999999992
+                        },
+                        "material": {
+                            "transparent": true,
+                            "depthTest": true
+                        }
+                    },
+                    "CryptoOrbParticleSpheres \/ inner": {
+                        "simulation": {
+                            "uniforms": {
+                                "uCurlSize": 0.909999999999999,
+                                "uCurlNoiseSpeed": 0.19999999999999996,
+                                "uCurlStrength": 0.07500000000000004,
+                                "uCurl": true,
+                                "uLerpSpeed": 0.2,
+                                "uFluidStrength": 0.11499999999999974
+                            }
+                        },
+                        "material": {
+                            "uniforms": {
+                                "uBaseColor": {
+                                    "r": 0.5372549019607843,
+                                    "g": 0.6784313725490196,
+                                    "b": 0.7294117647058823,
+                                    "a": 1
+                                },
+                                "uParticleSize": 0.2,
+                                "uOpacity": 0.5600000000000002
+                            }
+                        },
+                        "count": 1024,
+                        "visible": true
+                    },
+                    "CryptoOrbParticleSpheres \/ outer": {
+                        "simulation": {
+                            "uniforms": {
+                                "uCurlSize": 1.3200000000000005,
+                                "uCurlStrength": 0.068,
+                                "uCurlNoiseSpeed": 0.12000000000000002,
+                                "uCurl": true,
+                                "uFluidStrength": 0.13199999999999967
+                            }
+                        },
+                        "material": {
+                            "uniforms": {
+                                "uBaseColor": {
+                                    "r": 0.8901960784313725,
+                                    "g": 0.43529411764705883,
+                                    "b": 0.7254901960784313,
+                                    "a": 1
+                                },
+                                "uParticleSize": 0.15
+                            }
+                        }
+                    },
+                    "Electric-branches \/ Global": {
+                        "uniforms": {
+                            "uBaseColor": {
+                                "r": 0.25882352941176473,
+                                "g": 0.23529411764705882,
+                                "b": 0.3254901960784314,
+                                "a": 1
+                            },
+                            "uLineWidth": 0.005400000000000002,
+                            "uHighlightPower": 2.7299999999999986,
+                            "uHideProgress": 0,
+                            "uHighlightLength": 0.43999999999999984,
+                            "uExtraColor": {
+                                "r": 0.8196078431372549,
+                                "g": 0.7098039215686275,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uFresnelOffset": 0.6330000000000001,
+                            "uFresnelFalloff": 0.22999999999999995,
+                            "uFresnelAmount": 1
+                        }
+                    },
+                    "CryptoLine-inner-outer \/ Global": {
+                        "uniforms": {
+                            "uBaseColor": {
+                                "r": 0.5372549019607843,
+                                "g": 0.6313725490196078,
+                                "b": 0.6470588235294118,
+                                "a": 1
+                            },
+                            "uLineWidth": 0.003,
+                            "uHighlightPower": 5
+                        }
+                    },
+                    "Post FX": {
+                        "bloom": {
+                            "enabled": true,
+                            "threshold": 1.4400000000000004,
+                            "strength": 0.5099999999999999,
+                            "radius": 1
+                        },
+                        "chromaticAberration": {
+                            "maxDistort": 0.689,
+                            "bendAmount": -0.09589999999999999
+                        },
+                        "vignette": {
+                            "enabled": false
+                        },
+                        "bloomPassColor": {
+                            "threshold": 1.0600000000000003,
+                            "strength": 1.1999999999999993,
+                            "radius": 1.2400000000000007,
+                            "enabled": false
+                        },
+                        "directionalBloom": {
+                            "enabled": false
+                        },
+                        "noise": {
+                            "strength": 0.2
+                        }
+                    },
+                    "CryptoOrbGlassSphere": {
+                        "material": {
+                            "roughness": 1,
+                            "iridescence": 0.41,
+                            "dispersion": 7.309999999999996,
+                            "thickness": 0.21999999999999997,
+                            "ior": 1.1800000000000002,
+                            "anisotropy": 0,
+                            "attenuationDistance": 10,
+                            "attenuationColor": {
+                                "r": 0.09411764705882353,
+                                "g": 0.09411764705882353,
+                                "b": 0.09411764705882353,
+                                "a": 1
+                            },
+                            "clearcoat": 0,
+                            "clearcoatRoughness": 0,
+                            "iridescenceIOR": 2.100000000000004,
+                            "sheen": 1,
+                            "sheenRoughness": 1,
+                            "sheenColor": {
+                                "r": 0.6235294117647059,
+                                "g": 0.3254901960784314,
+                                "b": 0.16470588235294117,
+                                "a": 1
+                            },
+                            "specularIntensity": 0.5899999999999999,
+                            "specularColor": {
+                                "r": 0.5411764705882353,
+                                "g": 0.25882352941176473,
+                                "b": 0.5137254901960784,
+                                "a": 1
+                            },
+                            "reflectivity": 1,
+                            "envMapRotation": {
+                                "x": -1.1684073464101945,
+                                "y": 4.490000000000003,
+                                "z": 0.3800000000000001
+                            },
+                            "fresnelAmount": 3.709999999999995,
+                            "transmission": 1,
+                            "envMapIntensity": 2.3,
+                            "fresnelOffset": 0,
+                            "fresnelFalloff": 1.1800000000000008,
+                            "color": {
+                                "r": 0.9725490196078431,
+                                "g": 0.9725490196078431,
+                                "b": 0.9725490196078431,
+                                "a": 1
+                            },
+                            "blending": "1",
+                            "side": "0"
+                        },
+                        "visible": true
+                    },
+                    "Cameras \/ Settings": {
+                        "cameraPivotAngle": {
+                            "x": 0.1,
+                            "y": 0.1
+                        },
+                        "cameraPivotStrength": 1,
+                        "cameraPivotOffset": 20,
+                        "cameraXTranslate": 0,
+                        "cameraPivotRollAmount": 0.3,
+                        "pointerLerpSpeed1": 0.02
+                    },
+                    "CryptoLine-inner-outer \/ Line": {
+                        "material": {
+                            "transparent": true,
+                            "depthTest": false,
+                            "depthWrite": true,
+                            "colorWrite": true,
+                            "blending": "1"
+                        },
+                        "transforms": {
+                            "scale": {
+                                "x": 1
+                            },
+                            "position": {
+                                "x": 0
+                            }
+                        },
+                        "uniforms": {
+                            "uOpacity": 1
+                        },
+                        "visible": true
+                    },
+                    "Electric-branches \/ Line": {
+                        "material": {
+                            "blending": "2",
+                            "transparent": true,
+                            "depthTest": true
+                        },
+                        "transforms": {
+                            "scale": {
+                                "x": 1.1,
+                                "y": 1.1,
+                                "z": 1.1
+                            }
+                        },
+                        "visible": true
+                    },
+                    "Extra-branches \/ Global": {
+                        "uniforms": {
+                            "uBaseColor": {
+                                "r": 0.9450980392156862,
+                                "g": 0.7843137254901961,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uLineWidth": 0.005999999999999979,
+                            "uHighlightLength": 0.1
+                        }
+                    },
+                    "Extra-branches \/ Line": {
+                        "material": {
+                            "blending": "2",
+                            "transparent": true,
+                            "depthWrite": true,
+                            "colorWrite": true,
+                            "depthTest": true
+                        },
+                        "visible": false,
+                        "uniforms": {
+                            "uOpacity": 0.2
+                        },
+                        "transforms": {
+                            "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                            }
+                        }
+                    },
+                    "hover-line \/ Global": {
+                        "uniforms": {
+                            "uHoverColor": {
+                                "r": 1,
+                                "g": 0.5058823529411764,
+                                "b": 0.26666666666666666,
+                                "a": 1
+                            },
+                            "uBaseColor": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0,
+                                "a": 1
+                            },
+                            "uMouseFresnelAmount": 6.059999999999991,
+                            "uMouseRadius": 0.11,
+                            "uMouseFresnelOffset": 0.01
+                        }
+                    },
+                    "hover-line \/ Line": {
+                        "material": {
+                            "blending": "2"
+                        },
+                        "transforms": {
+                            "scale": {
+                                "x": 1.1,
+                                "y": 1.1,
+                                "z": 1.1
+                            }
+                        }
+                    },
+                    "Fluid Sim": {
+                        "simulation": {
+                            "mouseRadius": 0.05,
+                            "curlStrength": 0.0812,
+                            "clearValue": 0,
+                            "dissipation": 0.016499999999999845,
+                            "viscosity": 0.015873015873015872
+                        },
+                        "fluid": {
+                            "forceClamp": 30,
+                            "force": 20
+                        }
+                    }
+                }
+            },
+            "sequence": {
+                "subUnitsPerUnit": 30,
+                "length": 35.47,
+                "type": "PositionalSequence",
+                "tracksByObject": {
+                    "Cameras \/ Camera 1": {
+                        "trackData": {},
+                        "trackIdByPropPath": {}
+                    },
+                    "Electric-branches \/ Global": {
+                        "trackData": {
+                            "0kLKUVgKd-": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Electric-branches \/ Global:[\"uniforms\",\"uTimeProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "__etIdk9rv",
+                                        "position": 1.067,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.18,
+                                            0.975
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "feej9gcTkU",
+                                        "position": 10.533,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.624,
+                                            0.448,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            },
+                            "PrwP4EWWWQ": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Electric-branches \/ Global:[\"uniforms\",\"uHighlightLength\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "WwZlh6rfW_",
+                                        "position": 1.067,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.18,
+                                            0.641
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0.43999999999999984
+                                    },
+                                    {
+                                        "id": "2Aa00SeaUE",
+                                        "position": 10.333,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uTimeProgress\"]": "0kLKUVgKd-",
+                            "[\"uniforms\",\"uHighlightLength\"]": "PrwP4EWWWQ"
+                        }
+                    },
+                    "Extra-branches \/ Global": {
+                        "trackData": {
+                            "JaInCSkaln": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Extra-branches \/ Global:[\"uniforms\",\"uTimeProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "-RKmnoKjXh",
+                                        "position": 7.3,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.55,
+                                            0.085
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "OCQuwQAT3j",
+                                        "position": 33.467,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.68,
+                                            0.53,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uTimeProgress\"]": "JaInCSkaln"
+                        }
+                    }
+                }
+            }
+        },
+        "ComputingOrb": {
+            "staticOverrides": {
+                "byObject": {
+                    "Cameras \/ Camera 1": {
+                        "transforms": {
+                            "position": {
+                                "z": 7.250000000000007,
+                                "x": 0.7700000000000002,
+                                "y": 0
+                            }
+                        },
+                        "enableLookAt": false
+                    },
+                    "Computing Orb Bands": {
+                        "uniforms": {
+                            "uHighlightPower": 39.90000000000002,
+                            "uHighlightColor": {
+                                "r": 0.9137254901960784,
+                                "g": 0.3843137254901961,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uFadeLength": 0.028799999999999975,
+                            "uMatcapBlendMode": 1,
+                            "uMatcapContrast": 1.6400000000000008,
+                            "uFadeContrast": 36.469999999999985,
+                            "uSpeed": 0.08,
+                            "uColor": {
+                                "r": 0.9411764705882353,
+                                "g": 0.8901960784313725,
+                                "b": 0.9803921568627451,
+                                "a": 1
+                            },
+                            "uFillRepeat": 3,
+                            "uStrandOffset": 0.021000000000000005,
+                            "uBundleOffset": 28.16999999999999,
+                            "uFillLength": 0.6919999999999997,
+                            "uStartFadeLength": 0.04300000000000001,
+                            "uEndFadeLength": 0.001,
+                            "uEmissiveColor": {
+                                "r": 0.7254901960784313,
+                                "g": 0.9215686274509803,
+                                "b": 0.9647058823529412,
+                                "a": 1
+                            },
+                            "uIOR": 1.6149999999999987,
+                            "uSpecularColor": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uMetalness": 0,
+                            "uRoughness": 0.2,
+                            "uOpacity": 0.8699999999999999,
+                            "uLightMapIntensity": 0,
+                            "uRevealProgress": 1,
+                            "uMouseRadius": 0.007299999999999993,
+                            "uFresnelAmount": 2.6899999999999973,
+                            "uFresnelOffset": 0.016,
+                            "uFresnelFalloff": 2.659999999999997
+                        },
+                        "material": {
+                            "depthWrite": true,
+                            "blending": "1",
+                            "transparent": true,
+                            "wireframe": false
+                        },
+                        "transforms": {
+                            "rotation": {
+                                "z": 0.54,
+                                "x": 0.13999999999999968
+                            },
+                            "scale": {
+                                "x": 2.4,
+                                "y": 2.4,
+                                "z": 2.4
+                            }
+                        }
+                    },
+                    "Background": {
+                        "color": {
+                            "r": 0.8862745098039215,
+                            "g": 0.9294117647058824,
+                            "b": 0.9725490196078431,
+                            "a": 1
+                        },
+                        "uniforms": {
+                            "uColor2": {
+                                "r": 0.3254901960784314,
+                                "g": 0.6784313725490196,
+                                "b": 0.9333333333333333,
+                                "a": 1
+                            },
+                            "uColor3": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uColor1": {
+                                "r": 0.4117647058823529,
+                                "g": 0.21176470588235294,
+                                "b": 0.8431372549019608,
+                                "a": 1
+                            },
+                            "uColor3Brightness": 1,
+                            "uGradientMidPoint": 0.3900000000000002,
+                            "uColor2Brightness": 1,
+                            "uColor1Brightness": 1,
+                            "uUseTexture": false,
+                            "uTextureSize": {
+                                "x": 4500,
+                                "y": 3000
+                            },
+                            "uScale1": 2.5700000000000025,
+                            "uOffset1": {
+                                "x": 1.5899999999999987,
+                                "y": -1.8600000000000005
+                            },
+                            "uScale2": 2.139999999999998,
+                            "uOffset2": {
+                                "x": 0.5400000000000004,
+                                "y": 0.25,
+                                "z": -0.02000000000000001
+                            }
+                        }
+                    },
+                    "Post FX": {
+                        "chromaticAberration": {
+                            "enabled": true,
+                            "maxDistort": 1.7539999999999996
+                        },
+                        "bloom": {
+                            "enabled": true,
+                            "threshold": 1.12,
+                            "radius": 1.1,
+                            "strength": 0.3500000000000001
+                        },
+                        "vignette": {
+                            "enabled": false
+                        },
+                        "bloomPassColor": {
+                            "threshold": 1.4099999999999995,
+                            "radius": 1,
+                            "enabled": false,
+                            "strength": 0.3999999999999999
+                        },
+                        "directionalBloom": {
+                            "enabled": false
+                        },
+                        "noise": {
+                            "strength": 0.2
+                        }
+                    },
+                    "Cameras \/ Settings": {
+                        "cameraPivotStrength": 1,
+                        "cameraPivotOffset": 14.820000000000007,
+                        "cameraPivotAngle": {
+                            "x": 0.1,
+                            "y": 0.1
+                        },
+                        "cameraPivotRollAmount": 0.4,
+                        "cameraYTranslate": 0,
+                        "cameraXTranslate": 0,
+                        "pointerLerpSpeed1": 0.02
+                    },
+                    "Computing Orb Extra Threads": {
+                        "uniforms": {
+                            "uColor": {
+                                "r": 0.6745098039215687,
+                                "g": 0.6705882352941176,
+                                "b": 0.9686274509803922,
+                                "a": 1
+                            },
+                            "uMatcapContrast": 0.38,
+                            "uFillLength": 1,
+                            "uFadeContrast": 11.219999999999999,
+                            "uHighlightPower": 71.49999999999991,
+                            "uHighlightColor": {
+                                "r": 0.9607843137254902,
+                                "g": 0.15294117647058825,
+                                "b": 0.8784313725490196,
+                                "a": 1
+                            },
+                            "uSpeed": 0.10999999999999999,
+                            "uFillRepeat": 5,
+                            "uStrandOffset": 0.19000000000000006,
+                            "uBundleOffset": 19.049999999999983,
+                            "uStartFadeLength": 0.5670000000000004,
+                            "uEndFadeLength": 0,
+                            "uEmissiveColor": {
+                                "r": 0.9568627450980393,
+                                "g": 0.5568627450980392,
+                                "b": 0.9921568627450981,
+                                "a": 1
+                            },
+                            "uSpecularColor": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uLightMapIntensity": 0
+                        },
+                        "transforms": {
+                            "rotation": {
+                                "x": 0.13999999999999968,
+                                "z": 0.54
+                            },
+                            "scale": {
+                                "x": 2.4,
+                                "y": 2.4,
+                                "z": 2.4
+                            }
+                        }
+                    },
+                    "Computing Orb Test Mesh": {
+                        "uniforms": {
+                            "uProgress": 0
+                        }
+                    }
+                }
+            },
+            "sequence": {
+                "subUnitsPerUnit": 30,
+                "length": 5.66,
+                "type": "PositionalSequence",
+                "tracksByObject": {
+                    "Computing Orb Bands": {
+                        "trackData": {
+                            "ZdQXNL5W9h": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Computing Orb Bands:[\"uniforms\",\"uRevealProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "UtYyOZBhun",
+                                        "position": 0.533,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.25,
+                                            0.46
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "tF_kmpbfN-",
+                                        "position": 4.533,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.45,
+                                            0.94,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uRevealProgress\"]": "ZdQXNL5W9h"
+                        }
+                    },
+                    "Computing Orb Extra Threads": {
+                        "trackData": {
+                            "ujuAZthtkG": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Computing Orb Extra Threads:[\"uniforms\",\"uRevealProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "yYCKDOSHMC",
+                                        "position": 0.533,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "QukKUscb4m",
+                                        "position": 4,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uRevealProgress\"]": "ujuAZthtkG"
+                        }
+                    }
+                }
+            }
+        },
+        "BiologyOrb": {
+            "staticOverrides": {
+                "byObject": {
+                    "Cameras \/ Camera 1": {
+                        "enableLookAt": false,
+                        "transforms": {
+                            "position": {
+                                "y": -0.41000000000000003,
+                                "z": 9.179999999999955,
+                                "x": -0.5300000000000001
+                            }
+                        },
+                        "lookAtTarget": {
+                            "y": 0
+                        }
+                    },
+                    "Cameras \/ Settings": {
+                        "cameraPivotStrength": 1,
+                        "cameraPivotOffset": 20,
+                        "cameraPivotAngle": {
+                            "x": 0.15,
+                            "y": 0.1
+                        },
+                        "cameraXTranslate": 0,
+                        "cameraPivotRollAmount": 0.3,
+                        "cameraYTranslate": 0,
+                        "cameraZTranslate": 0,
+                        "pointerLerpSpeed1": 0.02
+                    },
+                    "Biology Orb \/ Iris": {
+                        "uniforms": {
+                            "uMatcapContrast": 1.3099999999999992,
+                            "uRevealProgress": 1,
+                            "uColor": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uColor2": {
+                                "r": 0.3803921568627451,
+                                "g": 1,
+                                "b": 0.7764705882352941,
+                                "a": 1
+                            },
+                            "uColor3": {
+                                "r": 0.7843137254901961,
+                                "g": 0.8941176470588236,
+                                "b": 0.9137254901960784,
+                                "a": 1
+                            },
+                            "uColor1": {
+                                "r": 0.40784313725490196,
+                                "g": 0.29411764705882354,
+                                "b": 0.7843137254901961,
+                                "a": 1
+                            },
+                            "uColor3Brightness": 1.2499999999999998,
+                            "uColor1Brightness": 3.449999999999998,
+                            "uColor2Brightness": 2.020000000000001,
+                            "uMetalness": 0,
+                            "uFillLength": 0.38800000000000007,
+                            "uEndFadeLength": 0.9329999999999999,
+                            "uStartFadeLength": 0.10400000000000006,
+                            "uSpeed": 0.2
+                        },
+                        "material": {
+                            "depthWrite": true,
+                            "depthTest": true,
+                            "blending": "1",
+                            "transparent": false,
+                            "side": "0"
+                        },
+                        "transforms": {
+                            "rotation": {
+                                "x": -0.1,
+                                "y": 0.4,
+                                "z": 0.5
+                            },
+                            "position": {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            }
+                        },
+                        "visible": true
+                    },
+                    "Post FX": {
+                        "bloom": {
+                            "enabled": true,
+                            "threshold": 1.5599999999999996,
+                            "strength": 0.27999999999999936,
+                            "radius": 0.13999999999999843
+                        },
+                        "chromaticAberration": {
+                            "enabled": true,
+                            "maxDistort": 1.0679999999999998,
+                            "bendAmount": -0.02590000000000002
+                        },
+                        "vignette": {
+                            "enabled": false
+                        },
+                        "noise": {
+                            "enabled": true,
+                            "strength": 0.048000000000000015
+                        },
+                        "directionalBloom": {
+                            "enabled": false
+                        },
+                        "bloomPassColor": {
+                            "enabled": false,
+                            "threshold": 1.8099999999999998,
+                            "strength": 1.3999999999999995,
+                            "radius": 1
+                        }
+                    },
+                    "Background": {
+                        "color": {
+                            "r": 0.9333333333333333,
+                            "g": 0.9098039215686274,
+                            "b": 0.9725490196078431,
+                            "a": 1
+                        },
+                        "uniforms": {
+                            "uColor1": {
+                                "r": 0.07450980392156863,
+                                "g": 0.6235294117647059,
+                                "b": 0.6235294117647059,
+                                "a": 1
+                            },
+                            "uColor2": {
+                                "r": 0.7372549019607844,
+                                "g": 0.25098039215686274,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uColor3": {
+                                "r": 0.8784313725490196,
+                                "g": 1,
+                                "b": 0.9803921568627451,
+                                "a": 1
+                            },
+                            "uOffset": {
+                                "x": 16.409999999999936,
+                                "y": -1.3299999999999732
+                            },
+                            "uGradientMidPoint": 0.7399999999999998,
+                            "uScale": 0.42000000000007054,
+                            "uUseTexture": false,
+                            "uTextureSize": {
+                                "x": 1920,
+                                "y": 1207
+                            },
+                            "uOffset1": {
+                                "x": 4.65,
+                                "y": 3.41,
+                                "z": -0.019999999999999636
+                            },
+                            "uOffset2": {
+                                "x": 4.15,
+                                "y": -1.6,
+                                "z": 1.01
+                            },
+                            "uScale2": 3.0499999999999825,
+                            "uScale1": 3.24,
+                            "uScale3": 3.49,
+                            "uOffset3": {
+                                "x": 2.65,
+                                "y": -0.37
+                            },
+                            "uColor1Brightness": 1.79,
+                            "uColor2Brightness": 2.9
+                        },
+                        "material": {
+                            "depthWrite": true,
+                            "transparent": true,
+                            "depthTest": true
+                        }
+                    },
+                    "Biology Orb \/ Group": {
+                        "transforms": {
+                            "rotation": {
+                                "x": 0.7800000000000005,
+                                "z": 0.8100000000000005,
+                                "y": 0.08000000000000196
+                            },
+                            "position": {
+                                "x": -1.3400000000000005,
+                                "y": 0.7999999999999999,
+                                "z": 0
+                            },
+                            "scale": {
+                                "x": 1.8,
+                                "y": 1.8,
+                                "z": 1.8
+                            }
+                        }
+                    },
+                    "Biology Orb \/ Ball": {
+                        "visible": true,
+                        "material": {
+                            "blending": "1",
+                            "transparent": false,
+                            "side": "0",
+                            "depthWrite": true,
+                            "ior": 1.15,
+                            "bumpScale": 1,
+                            "thickness": 0.23000000000000007,
+                            "dispersion": 4.590000000000018,
+                            "sheenColor": {
+                                "r": 0.25882352941176473,
+                                "g": 1,
+                                "b": 0.803921568627451,
+                                "a": 0.69
+                            },
+                            "fresnelOffset": 0,
+                            "roughness": 1,
+                            "fresnelFalloff": 1.4300000000000008,
+                            "fresnelAmount": 3.320000000000001,
+                            "opacity": 0.9900000000000004,
+                            "iridescence": 1,
+                            "clearcoat": 0.23000000000000034,
+                            "sheen": 1,
+                            "sheenRoughness": 0,
+                            "normalMap": {
+                                "type": "image"
+                            },
+                            "map": {
+                                "type": "image"
+                            },
+                            "normalScale": {
+                                "x": 1,
+                                "y": 1.47
+                            },
+                            "envMapRotation": {
+                                "x": -6.739999999999991,
+                                "y": -0.9499999999999997,
+                                "z": 5.039999999999989
+                            },
+                            "attenuationDistance": 200,
+                            "attenuationColor": {
+                                "r": 0.8352941176470589,
+                                "g": 0.5411764705882353,
+                                "b": 0.9725490196078431,
+                                "a": 1
+                            },
+                            "envMapIntensity": 2.310000000000002,
+                            "iridescenceIOR": 1.2800000000000145,
+                            "specularIntensity": 0,
+                            "transmission": 1,
+                            "envMap": {
+                                "type": "image"
+                            },
+                            "clearcoatRoughness": 0,
+                            "depthTest": true,
+                            "color": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "normalMapRepeat": {
+                                "x": 7.262999999999993,
+                                "y": 4.299999999999992
+                            },
+                            "roughnessMapRepeat": {
+                                "x": 4.463000000000009,
+                                "y": 2.1899999999999977
+                            },
+                            "aoMapRepeat": {
+                                "x": 7.262999999999993,
+                                "y": 4.299999999999992
+                            },
+                            "wireframe": false,
+                            "colorWrite": true,
+                            "highlightColor": {
+                                "r": 0.36470588235294116,
+                                "g": 0.8235294117647058,
+                                "b": 0.8392156862745098,
+                                "a": 1
+                            }
+                        },
+                        "uniforms": {
+                            "uColor1": {
+                                "r": 0.9686274509803922,
+                                "g": 0.9254901960784314,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uFresnelAmount": 1.5199999999999867,
+                            "uFresnelOffset": 0,
+                            "uFresnelPower": 2.5000000000000036,
+                            "uFresnelFalloff": 1.4799999999999978,
+                            "uColor1Brightness": 1.2000000000000002,
+                            "uLightPosition": {
+                                "x": -8,
+                                "y": 6,
+                                "z": -5
+                            },
+                            "uShininess": 35,
+                            "uAmbientColor": {
+                                "r": 0.8745098039215686,
+                                "g": 0.8235294117647058,
+                                "b": 0.9607843137254902,
+                                "a": 1
+                            },
+                            "uLightColor": {
+                                "r": 0.8588235294117647,
+                                "g": 0.5490196078431373,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uLightIntensity": 1.1500000000000006,
+                            "uSpecularIntensity": 0.469999999999999
+                        }
+                    },
+                    "Biology Orb \/ Iris Lines": {
+                        "transforms": {
+                            "rotation": {
+                                "x": -0.1,
+                                "y": 0.4,
+                                "z": 0.5
+                            },
+                            "position": {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            }
+                        },
+                        "material": {
+                            "depthWrite": false,
+                            "depthTest": true,
+                            "blending": "2",
+                            "color": {
+                                "r": 0.3764705882352941,
+                                "g": 0.8862745098039215,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "transparent": true,
+                            "side": "0"
+                        },
+                        "uniforms": {
+                            "diffuse": {
+                                "r": 0.43137254901960786,
+                                "g": 0.8274509803921568,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "linewidth": 1.342999999999996,
+                            "dashSize": 1,
+                            "gapSize": 1,
+                            "dashOffset": 0,
+                            "dashScale": 1,
+                            "opacity": 0.9500000000000004,
+                            "uRevealProgress": 1,
+                            "worldUnits": 1
+                        },
+                        "visible": true
+                    },
+                    "Biology Orb \/ Iris Lines 2": {
+                        "material": {
+                            "blending": "2",
+                            "transparent": true,
+                            "depthWrite": false
+                        },
+                        "visible": true,
+                        "uniforms": {
+                            "diffuse": {
+                                "r": 0.5019607843137255,
+                                "g": 0.40784313725490196,
+                                "b": 0.9803921568627451,
+                                "a": 1
+                            },
+                            "uRevealProgress": 1,
+                            "opacity": 1.5800000000000014,
+                            "uAmbientParticleProgress": 0,
+                            "linewidth": 1.1820000000000004
+                        }
+                    },
+                    "Biology Orb \/ Iris Lines Two": {
+                        "uniforms": {
+                            "diffuse": {
+                                "r": 0.8784313725490196,
+                                "g": 0.6274509803921569,
+                                "b": 0.07058823529411765,
+                                "a": 1
+                            }
+                        }
+                    },
+                    "Biology Orb \/ Iris Lines 3": {
+                        "visible": true,
+                        "material": {
+                            "blending": "2",
+                            "depthWrite": false
+                        },
+                        "uniforms": {
+                            "uRevealProgress": 1,
+                            "diffuse": {
+                                "r": 0.28627450980392155,
+                                "g": 1,
+                                "b": 0.9803921568627451,
+                                "a": 1
+                            }
+                        }
+                    }
+                }
+            },
+            "sequence": {
+                "subUnitsPerUnit": 30,
+                "length": 17.4,
+                "type": "PositionalSequence",
+                "tracksByObject": {
+                    "Biology Orb \/ Iris": {
+                        "trackData": {
+                            "Uask-PsNn8": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Biology Orb \/ Iris:[\"uniforms\",\"uRevealProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "3VzuavECI0",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.455,
+                                            0.03
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "yjZ6FKuig9",
+                                        "position": 3.867,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.515,
+                                            0.955,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            },
+                            "8icKPq9vN0": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Biology Orb \/ Iris:[\"uniforms\",\"uContractionStrength\"]",
+                                "keyframes": []
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uRevealProgress\"]": "Uask-PsNn8",
+                            "[\"uniforms\",\"uContractionStrength\"]": "8icKPq9vN0"
+                        }
+                    },
+                    "Biology Orb \/ Group": {
+                        "trackData": {},
+                        "trackIdByPropPath": {}
+                    },
+                    "Biology Orb \/ Iris Lines": {
+                        "trackData": {
+                            "t-3yKNYN96": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Biology Orb \/ Iris Lines:[\"uniforms\",\"uRevealProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "nTLuecL09D",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.165,
+                                            0.84
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "PK5fbV6H2l",
+                                        "position": 14.633,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.44,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            },
+                            "RlHhLI_sty": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Biology Orb \/ Iris Lines:[\"uniforms\",\"uParticleProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "PAwYPVWuwG",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.165,
+                                            0.84
+                                        ],
+                                        "type": "bezier",
+                                        "value": -0.019000000000000003
+                                    },
+                                    {
+                                        "id": "Ku5ixbZbbR",
+                                        "position": 11.767,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.44,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0.979
+                                    }
+                                ]
+                            },
+                            "NDOGho1G-K": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Biology Orb \/ Iris Lines:[\"uniforms\",\"uAmbientParticleProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "tUTRoFRn1o",
+                                        "position": 0.633,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.165,
+                                            0.84
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "A4OXkTwXC4",
+                                        "position": 16.9,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.44,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uRevealProgress\"]": "t-3yKNYN96",
+                            "[\"uniforms\",\"uParticleProgress\"]": "RlHhLI_sty",
+                            "[\"uniforms\",\"uAmbientParticleProgress\"]": "NDOGho1G-K"
+                        }
+                    },
+                    "Biology Orb \/ Iris Lines 2": {
+                        "trackData": {
+                            "eVFr4ao0HY": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Biology Orb \/ Iris Lines 2:[\"uniforms\",\"uRevealProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "XIostsl1In",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.165,
+                                            0.84
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "l9VP5bewsm",
+                                        "position": 17.1,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.44,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            },
+                            "D0P_q0c6bN": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Biology Orb \/ Iris Lines 2:[\"uniforms\",\"uParticleProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "Pmrf_glBHZ",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.165,
+                                            0.84
+                                        ],
+                                        "type": "bezier",
+                                        "value": -0.01900000000000001
+                                    },
+                                    {
+                                        "id": "sxpgVEukZE",
+                                        "position": 12.233,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.44,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0.974000000000002
+                                    }
+                                ]
+                            },
+                            "vrDyIRxdHz": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Biology Orb \/ Iris Lines 2:[\"uniforms\",\"uAmbientParticleProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "kl0N8hRmou",
+                                        "position": 0.633,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.165,
+                                            0.84
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "bcNN56qSfp",
+                                        "position": 14.633,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.44,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uRevealProgress\"]": "eVFr4ao0HY",
+                            "[\"uniforms\",\"uParticleProgress\"]": "D0P_q0c6bN",
+                            "[\"uniforms\",\"uAmbientParticleProgress\"]": "vrDyIRxdHz"
+                        }
+                    }
+                }
+            }
+        },
+        "EngineeringOrb": {
+            "staticOverrides": {
+                "byObject": {
+                    "Cameras \/ Camera 1": {
+                        "transforms": {
+                            "position": {
+                                "z": 7.979999999999988,
+                                "x": 0.8400000000000003
+                            }
+                        }
+                    },
+                    "Cameras \/ Settings": {
+                        "cameraPivotStrength": 1,
+                        "cameraPivotOffset": 20,
+                        "cameraPivotAngle": {
+                            "x": 0.1,
+                            "y": 0.1
+                        },
+                        "cameraPivotRollAmount": 0.3,
+                        "pointerLerpSpeed1": 0.02,
+                        "cameraZTranslate": 0
+                    },
+                    "Engineering Orb": {
+                        "uniforms": {
+                            "uMatcapContrast": 1.0199999999999996,
+                            "uSpeed": 0.17999999999999988,
+                            "uRevealProgress": 0,
+                            "uColor": {
+                                "r": 0.8509803921568627,
+                                "g": 0.9058823529411765,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uFillRepeat": 1,
+                            "uFillLength": 1,
+                            "uStartFadeLength": 0.5,
+                            "uEndFadeLength": 0.03599999999999959,
+                            "uHighlightStrength": 70.40000000000013,
+                            "uRoughness": 0.16100000000000003,
+                            "uMetalness": 0.5219999999999996,
+                            "uMatcapBlendMode": 3,
+                            "uEnvMapStrength": 1.032000000000041,
+                            "tNormal": {
+                                "type": "image"
+                            },
+                            "uNormalStrength": 0,
+                            "uDiffuseMatcapBlend": 1,
+                            "uMouseRadius": 6.099999999999958,
+                            "uMouseFalloff": 0.22000000000000014
+                        },
+                        "material": {
+                            "side": "0",
+                            "blending": "1",
+                            "depthWrite": true,
+                            "depthTest": true,
+                            "transparent": false,
+                            "roughness": 0.21999999999999983,
+                            "metalness": 1,
+                            "envMapRotation": {
+                                "y": 0
+                            },
+                            "color": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "envMapIntensity": 1,
+                            "transmission": 0,
+                            "opacity": 1,
+                            "thickness": 0.8400000000000003,
+                            "iridescence": 0,
+                            "iridescenceIOR": 1.5399999999999956,
+                            "ior": 3.619999999999999,
+                            "wireframe": false
+                        },
+                        "transforms": {
+                            "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                            },
+                            "rotation": {
+                                "x": 0,
+                                "z": 0,
+                                "y": 0
+                            }
+                        },
+                        "visible": true
+                    },
+                    "Post FX": {
+                        "bloom": {
+                            "enabled": true,
+                            "threshold": 1.3799999999999994,
+                            "strength": 0.6299999999999988,
+                            "radius": 1
+                        },
+                        "vignette": {
+                            "enabled": true
+                        },
+                        "bloomPassColor": {
+                            "strength": 0.27,
+                            "threshold": 1.4300000000000006,
+                            "radius": 0.879999999999999,
+                            "enabled": false
+                        },
+                        "directionalBloom": {
+                            "enabled": false
+                        }
+                    },
+                    "Background": {
+                        "color": {
+                            "r": 0.9647058823529412,
+                            "g": 0.9686274509803922,
+                            "b": 0.9490196078431372,
+                            "a": 1
+                        },
+                        "color2": {
+                            "r": 1,
+                            "g": 0.7647058823529411,
+                            "b": 0.5019607843137255,
+                            "a": 1
+                        },
+                        "color1": {
+                            "r": 1,
+                            "g": 1,
+                            "b": 1,
+                            "a": 1
+                        },
+                        "uniforms": {
+                            "uColor2": {
+                                "r": 0,
+                                "g": 0.4588235294117647,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uColor3": {
+                                "r": 0.15294117647058825,
+                                "g": 0.2549019607843137,
+                                "b": 0.9490196078431372,
+                                "a": 1
+                            },
+                            "uGradientMidPoint": 0.3900000000000001,
+                            "uColor1": {
+                                "r": 0.9490196078431372,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uColor2Brightness": 1,
+                            "uOffset": {
+                                "x": 0
+                            },
+                            "uColor3Brightness": 1,
+                            "uColor1Brightness": 1,
+                            "uScale2": 4.67,
+                            "uScale1": 1.78,
+                            "uOffset2": {
+                                "y": 3.6,
+                                "z": 1.37,
+                                "x": -5.94
+                            },
+                            "uOffset1": {
+                                "x": -2.82,
+                                "y": 1.22
+                            },
+                            "uColor4": {
+                                "r": 0.10588235294117647,
+                                "g": 0.5450980392156862,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uColor4BlendStart": 0.31,
+                            "uColor4BlendEnd": 1.44
+                        }
+                    },
+                    "Engineering Orb Gaps": {
+                        "material": {
+                            "blending": "1",
+                            "transparent": true,
+                            "depthWrite": false,
+                            "side": "0",
+                            "depthTest": true
+                        },
+                        "uniforms": {
+                            "uMatcapContrast": 0.9100000000000001,
+                            "uMatcapBlendMode": 2,
+                            "uHighlightStrength": 6.4999999999999964,
+                            "uSpeed": 0.2,
+                            "uFillRepeat": 1,
+                            "uColor": {
+                                "r": 0.9803921568627451,
+                                "g": 1,
+                                "b": 0.8156862745098039,
+                                "a": 1
+                            },
+                            "uStartFadeLength": 0.049000000000000016,
+                            "uEndFadeLength": 0.049000000000000016,
+                            "uFillLength": 1,
+                            "uHighlightColor": {
+                                "r": 0.788235294117647,
+                                "g": 1,
+                                "b": 0.7686274509803922,
+                                "a": 1
+                            },
+                            "uMouseRadius": 4.400000000000005,
+                            "uEnvMapStrength": 1.6,
+                            "uMouseFalloff": 0.5,
+                            "uRevealProgress": 1
+                        },
+                        "visible": true,
+                        "transforms": {
+                            "rotation": {
+                                "x": 0,
+                                "z": 0,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                            }
+                        }
+                    },
+                    "Engineering Orb Group": {
+                        "transforms": {
+                            "rotation": {
+                                "x": 0.850000000000001,
+                                "z": 0.26000000000000056
+                            },
+                            "scale": {
+                                "x": 2.2,
+                                "y": 2.2,
+                                "z": 2.2
+                            }
+                        }
+                    },
+                    "Engineering Orb Inner": {
+                        "material": {
+                            "opacity": 1,
+                            "transparent": true,
+                            "blending": "1",
+                            "color": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            }
+                        },
+                        "uniforms": {
+                            "uMatcapBlendMode": 4,
+                            "uEnvMapStrength": 0.40099999999999947,
+                            "uMetalness": 1,
+                            "uRoughness": 0,
+                            "uOpacity": 0.42000000000000026,
+                            "uMetalnessScale": 1
+                        },
+                        "visible": false
+                    },
+                    "Mouse Settings": {
+                        "mouseLerpSpeed": 0.03200000000000002
+                    }
+                }
+            },
+            "sequence": {
+                "subUnitsPerUnit": 30,
+                "length": 9.98,
+                "type": "PositionalSequence",
+                "tracksByObject": {
+                    "Engineering Orb": {
+                        "trackData": {
+                            "NJ3rkj-m_i": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Engineering Orb:[\"uniforms\",\"uRevealProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "EXCAphVjOd",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.25,
+                                            0.46
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "hjS5aORSCq",
+                                        "position": 3.667,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.45,
+                                            0.94,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uRevealProgress\"]": "NJ3rkj-m_i"
+                        }
+                    },
+                    "Engineering Orb Gaps": {
+                        "trackData": {
+                            "8doOcC1izE": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Engineering Orb Gaps:[\"uniforms\",\"uRevealProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "1SwcxsvDIL",
+                                        "position": 1.567,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.215,
+                                            0.61
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "CTGH8Wsey2",
+                                        "position": 3.833,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.355,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            },
+                            "SnUOv9ImWz": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Engineering Orb Gaps:[\"uniforms\",\"uHighlightRevealProgress\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "CoMkS12sw8",
+                                        "position": 1.833,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "cGpVWxQsGn",
+                                        "position": 2.433,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uRevealProgress\"]": "8doOcC1izE",
+                            "[\"uniforms\",\"uHighlightRevealProgress\"]": "SnUOv9ImWz"
+                        }
+                    }
+                }
+            }
+        },
+        "TeamOrb": {
+            "staticOverrides": {
+                "byObject": {
+                    "Background": {
+                        "uniforms": {
+                            "uColor2": {
+                                "r": 1,
+                                "g": 0.12549019607843137,
+                                "b": 0.6509803921568628,
+                                "a": 1
+                            },
+                            "uColor3": {
+                                "r": 0.7176470588235294,
+                                "g": 0.3607843137254902,
+                                "b": 0.9921568627450981,
+                                "a": 1
+                            },
+                            "uColor1": {
+                                "r": 0.9137254901960784,
+                                "g": 0.803921568627451,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uGradientMidPoint": 0.5,
+                            "uOffset": {
+                                "x": -0.5900000000000001,
+                                "y": -0.12999999999999987
+                            },
+                            "uUseTexture": false,
+                            "uScale1": 2.919999999999981,
+                            "uOffset1": {
+                                "x": 4.059999999999991,
+                                "y": 3.240000000000002,
+                                "z": 0.4500000000000002
+                            },
+                            "uScale2": 3.8699999999999926,
+                            "uOffset2": {
+                                "x": -1.3700000000000008,
+                                "y": -10.280000000000038,
+                                "z": 0.020000000000000025
+                            },
+                            "uColor1Brightness": 1.09,
+                            "uColor2Brightness": 1.7500000000000009,
+                            "uColor3Brightness": 0.9300000000000003,
+                            "uColor4BlendStart": 0,
+                            "uColor4": {
+                                "r": 0.7568627450980392,
+                                "g": 0.7607843137254902,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uColor4BlendEnd": 0.15999999999999986
+                        },
+                        "visible": true,
+                        "material": {
+                            "blending": "1",
+                            "transparent": true,
+                            "depthTest": true,
+                            "depthWrite": true
+                        }
+                    },
+                    "Cameras \/ Settings": {
+                        "cameraPivotStrength": 0,
+                        "cameraPivotAngle": {
+                            "x": 0.2,
+                            "y": 0.2
+                        },
+                        "cameraPivotOffset": 10.779999999999994
+                    },
+                    "Team Orb": {
+                        "uniforms": {
+                            "uRoughness": 0,
+                            "uMetalness": 1,
+                            "uScale": {
+                                "x": 0.4499999999999995,
+                                "y": 0.8499999999999999
+                            },
+                            "uMatcapBlendMode": 4,
+                            "uDiffuseMatcapBlend": 1,
+                            "uInsideGlowColor": {
+                                "r": 1,
+                                "g": 0.8901960784313725,
+                                "b": 0.8901960784313725,
+                                "a": 1
+                            },
+                            "uInsideGlowStrength": 0.8,
+                            "uColor": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                            },
+                            "uEnvMapStrength": 1.5,
+                            "tMatcap": {
+                                "type": "image"
+                            },
+                            "uDisplacementColor": {
+                                "r": 1,
+                                "g": 0.8745098039215686,
+                                "b": 0.9882352941176471,
+                                "a": 1
+                            },
+                            "tEmissiveMap": {
+                                "type": "image"
+                            },
+                            "uEnterBlockScale": 0
+                        },
+                        "transforms": {
+                            "position": {
+                                "x": 0,
+                                "y": 0,
+                                "z": 2.0000000000000004
+                            },
+                            "rotation": {
+                                "x": -0.050000000000000204
+                            }
+                        },
+                        "simulation": {
+                            "uniforms": {
+                                "uAmbientDisplacementScale": 0.1,
+                                "uAmbientDisplacementStrength": 0.05,
+                                "uAmbientDisplacementSpeed": 0,
+                                "uRotationSpeedY": 0.04,
+                                "uBeatOscillationSpeed": 5,
+                                "uBeatSpeed": 0.9,
+                                "uLerpSpeed": 1
+                            }
+                        },
+                        "material": {
+                            "transparent": true,
+                            "blending": "1",
+                            "side": "0",
+                            "depthTest": true,
+                            "depthWrite": true
+                        }
+                    },
+                    "Cameras \/ Camera 1": {
+                        "transforms": {
+                            "position": {
+                                "z": 7.9000000000000075,
+                                "x": 1.4
+                            }
+                        },
+                        "near": 1,
+                        "far": 50,
+                        "focalLength": 50
+                    },
+                    "Post FX": {
+                        "bloom": {
+                            "enabled": true,
+                            "strength": 0.5999999999999988,
+                            "radius": 1,
+                            "threshold": 1.1799999999999993
+                        },
+                        "directionalBloom": {
+                            "enabled": false,
+                            "threshold": 1.2300000000000002,
+                            "strength": 0.5900000000000001,
+                            "radius": 0.5300000000000002
+                        },
+                        "bloomPassColor": {
+                            "enabled": false
+                        },
+                        "vignette": {
+                            "enabled": false
+                        },
+                        "noise": {
+                            "strength": 0.2
+                        }
+                    },
+                    "Godrays": {
+                        "intensity": 10,
+                        "debug": false,
+                        "exponent": 4.680000000000002,
+                        "maxLimit": 1,
+                        "colourSpeed": 1.7899999999999996,
+                        "enabled": true,
+                        "sunPosition": {
+                            "z": -891.2899999999988,
+                            "x": -206.76999999999944
+                        }
+                    }
+                }
+            },
+            "sequence": {
+                "subUnitsPerUnit": 30,
+                "length": 10,
+                "type": "PositionalSequence",
+                "tracksByObject": {
+                    "Team Orb": {
+                        "trackData": {
+                            "18NznjLGkA": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Team Orb:[\"uniforms\",\"uEnterBlockScale\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "2hYIDTbVso",
+                                        "position": 0.6,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.467,
+                                            0.705
+                                        ],
+                                        "type": "bezier",
+                                        "value": 0
+                                    },
+                                    {
+                                        "id": "HXfsXOZgAN",
+                                        "position": 2.9,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.555,
+                                            0.54,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": 1
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uEnterBlockScale\"]": "18NznjLGkA"
+                        }
+                    }
+                }
+            }
+        },
+        "Global WebGL": {
+            "staticOverrides": {
+                "byObject": {
+                    "Fluid Sim": {
+                        "simulation": {
+                            "mouseRadius": 0.11999999999999998,
+                            "curlStrength": 0.3684000000000013,
+                            "dissipation": 0.05340000000000012,
+                            "clearValue": 0,
+                            "viscosity": 0.47619047619047594,
+                            "pressure": 0.999
+                        },
+                        "fluid": {
+                            "force": 30,
+                            "forceClamp": 695.2,
+                            "iterations": 2
+                        }
+                    },
+                    "Post FX": {
+                        "noise": {
+                            "strength": 0.14539999999999867
+                        }
+                    },
+                    "Transition": {
+                        "uniforms": {
+                            "uNoise1Offset": {
+                                "x": 0.026000000000000016,
+                                "y": 0.0008000000000000073
+                            },
+                            "uNoise1Scale": {
+                                "x": 0.016700000000000017,
+                                "y": 0.030600000000000082
+                            },
+                            "uNoise2Scale": {
+                                "x": 0.1691000000000003,
+                                "y": 0.10059999999999993
+                            },
+                            "uCrossfadeSize": 0.4075000000000002,
+                            "uUvDistortion": 0.041500000000000044
+                        }
+                    }
+                }
+            }
+        },
+        "Article": {
+            "staticOverrides": {
+                "byObject": {
+                    "Background": {
+                        "uniforms": {
+                            "uScale1": 2.1399999999999983,
+                            "uScale2": 1.6600000000000006,
+                            "uOffset1": {
+                                "x": -3.66000000000001,
+                                "y": -0.3999999999999997
+                            },
+                            "uOffset2": {
+                                "x": -0.5100000000000005,
+                                "y": -0.27000000000000035
+                            },
+                            "uSpeed": 0.24,
+                            "uScale3": 1.5600000000000032
+                        }
+                    }
+                }
+            },
+            "sequence": {
+                "subUnitsPerUnit": 30,
+                "length": 10,
+                "type": "PositionalSequence",
+                "tracksByObject": {
+                    "Background": {
+                        "trackData": {
+                            "jn_9Y5fBac": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Background:[\"uniforms\",\"uColor1\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "3C6eDWN2fK",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.9960784940007982,
+                                            "g": 0.9960784940007982,
+                                            "b": 0.9960784940007982,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "k43UvuAJa3",
+                                        "position": 1,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 1,
+                                            "g": 0.3137254901960784,
+                                            "b": 0.3137254901960784,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "Wj9j2eUNct",
+                                        "position": 2,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.9490196078431372,
+                                            "g": 1,
+                                            "b": 1,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "CaCXMGNG3f",
+                                        "position": 3,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.4117647058823529,
+                                            "g": 0.21176470588235294,
+                                            "b": 0.8431372549019608,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "wNp3f0WoqO",
+                                        "position": 4,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.9137254901960784,
+                                            "g": 0.803921568627451,
+                                            "b": 1,
+                                            "a": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            "tAkMB6eFQQ": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Background:[\"uniforms\",\"uColor2\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "CyBxYtHUVZ",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.9999999999999999,
+                                            "g": 0.9843139745950885,
+                                            "b": 0.7764737558081337,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "9r5mXQOX67",
+                                        "position": 1,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.8235294117647058,
+                                            "g": 0.6823529411764706,
+                                            "b": 0.2549019607843137,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "Gw1-zBVgqc",
+                                        "position": 2,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0,
+                                            "g": 0.4588235294117647,
+                                            "b": 1,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "38TmgwSG3F",
+                                        "position": 3,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.3254901960784314,
+                                            "g": 0.6784313725490196,
+                                            "b": 0.9333333333333333,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "LOGk5AVxHF",
+                                        "position": 4,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 1,
+                                            "g": 0.12549019607843137,
+                                            "b": 0.6509803921568628,
+                                            "a": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            "TVNNnXaW8O": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Background:[\"uniforms\",\"uColor3\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "Qsek8ajbJT",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.9999999999999999,
+                                            "g": 0.9803924676542063,
+                                            "b": 0.9098053011777971,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "SYm4ohA-7c",
+                                        "position": 1,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.9803921568627451,
+                                            "g": 0.9568627450980393,
+                                            "b": 0.788235294117647,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "bT0Hz_JUrW",
+                                        "position": 2,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.15294117647058825,
+                                            "g": 0.2549019607843137,
+                                            "b": 0.9490196078431372,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "IehwRuenvD",
+                                        "position": 3,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 1,
+                                            "g": 1,
+                                            "b": 1,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "fSpFsArmsE",
+                                        "position": 4,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.7176470588235294,
+                                            "g": 0.3607843137254902,
+                                            "b": 0.9921568627450981,
+                                            "a": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            "tgCnkpoF4h": {
+                                "type": "BasicKeyframedTrack",
+                                "__debugName": "Background:[\"uniforms\",\"uColor4\"]",
+                                "keyframes": [
+                                    {
+                                        "id": "ad5fTZMJgs",
+                                        "position": 0,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            1,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.9999999999999999,
+                                            "g": 0.9803924676542063,
+                                            "b": 0.9098053011777971,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "q3qWVFO1gr",
+                                        "position": 1,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.9999999999999999,
+                                            "g": 0.9803924676542063,
+                                            "b": 0.9098053011777971,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "xusShI4X94",
+                                        "position": 2,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.10588235294117647,
+                                            "g": 0.5450980392156862,
+                                            "b": 1,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "UZ-THAZcaq",
+                                        "position": 3,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0.5
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.996078431372549,
+                                            "g": 0.9803921568627451,
+                                            "b": 0.9098039215686274,
+                                            "a": 1
+                                        }
+                                    },
+                                    {
+                                        "id": "3hHkv19TP4",
+                                        "position": 4,
+                                        "connectedRight": true,
+                                        "handles": [
+                                            0.5,
+                                            0.5,
+                                            0.5,
+                                            0
+                                        ],
+                                        "type": "bezier",
+                                        "value": {
+                                            "r": 0.7568627450980392,
+                                            "g": 0.7607843137254902,
+                                            "b": 1,
+                                            "a": 1
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        "trackIdByPropPath": {
+                            "[\"uniforms\",\"uColor1\"]": "jn_9Y5fBac",
+                            "[\"uniforms\",\"uColor2\"]": "tAkMB6eFQQ",
+                            "[\"uniforms\",\"uColor3\"]": "TVNNnXaW8O",
+                            "[\"uniforms\",\"uColor4\"]": "tgCnkpoF4h"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitionVersion": "0.4.0",
+    "revisionHistory": [
+        "HnbPs2zrqOJveuKQ",
+        "gtQMaFq2KZLufip_",
+        "U9NMXQfyNPYLfiyO",
+        "0617rMb9SBFnBjKo",
+        "bgiviuckCP5h_B-g",
+        "AFW3_VIpwlBBPq43",
+        "vjHguKDKJaJzX6w0",
+        "2Yy_BurE8r3U9WfU",
+        "accyVzyxBjXCFiP8",
+        "KBohPS7vXPJpZPOU",
+        "WxzNKZhQNUEMiDs_",
+        "4IIOllKPW06ih64O",
+        "Fj6lIWLopyOyJIRJ",
+        "aQ5JzkMs39Rw7AWf",
+        "gvDtKFPV_tBTSLwF",
+        "Gw8tST0OTruMoy79",
+        "cIBMKsGmtZXSQPfn",
+        "LnrsK1DgKUvfkTfh",
+        "6cNq35wv20Tmzg1j",
+        "Gp5sraTqL3oLqH4P",
+        "DF6IdcZb6EebGoSK",
+        "iikxvToIotVelC_T",
+        "lq1Ajq3-PylHDZ4M",
+        "YtiXHWZIKnC82Cee",
+        "jPD-a4u1fLYrQoGR",
+        "LY_Pq-JMI9-TSS9a",
+        "OLVkdrIFoxsQQj3d",
+        "nt45wuBkzYzrM6DM",
+        "T6AapVF2K9s7pvFA",
+        "JFTyNTfULR9RFeTJ",
+        "UfJLfXWQB0Bic7bG",
+        "_9-NubWl8jV9KT4l",
+        "V4o7qXTHatm2wRuE",
+        "f6t3cc_C7ECMON4Z",
+        "BO4DWXGlxZfWF1ZZ",
+        "VDdBDi67_AEhqbF-",
+        "N-rv8sxvI2BeZSRJ",
+        "kg2xkgZXTi6oxl20",
+        "rBICj3NTaB7NXCQu",
+        "9i8nMiLP-YfkVKvc",
+        "wsQbE1_QdE7uqNgh",
+        "imj4kam45X1PwAbe",
+        "2RFtRzYJW48Oekv8",
+        "5j31bE9brgsUdkze",
+        "P_Scd77GAfHEhumO",
+        "8j6n1_o7Xb9obF4u",
+        "kmzegN6SoCRXmF5d",
+        "5GSZnBa4ot-V_VF6",
+        "wdXhqE3he8XJPs5Z",
+        "9Ri-b3rX-eTmFm0H"
+    ]
+}

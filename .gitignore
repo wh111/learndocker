@@ -6,27 +6,12 @@ __pycache__/
 .venv/
 *.egg-info/
 .DS_Store
+.meteor/local/
 
 # 个人文件与商务材料，不进公开仓库
 *.pdf
 *.docx
 *.pptx
-*.jpg
-*.png
 简历_王恒_优化稿.md
-
-# 第三方克隆 / 非本次学习主项目
-blueyard-site/
-deploy/
-mujoco-learning/
-semantic-segmentation-editor/
-Shaders_RadianceCascades/
-sse-export-readable/
-sse-images/
-sse-internal/
-SUSTechPOINTS/
-three-cesium-examples/
-xtreme1/
-xtreme1-v0.9.1/
-.vscode/
-/package-lock.json
+/*.jpg
+/*.png
