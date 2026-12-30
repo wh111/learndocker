@@ -1,0 +1,14 @@
+# Web 框架：定义路由、请求校验、自动生成 OpenAPI 文档 (/docs)
+fastapi==0.115.0
+# ASGI 服务器：运行 FastAPI 应用（生产/容器入口）
+uvicorn[standard]==0.30.6
+# ORM：Python 对象 ↔ SQL 表映射
+sqlalchemy==2.0.35
+# MySQL 驱动：SQLAlchemy 通过它连接 MySQL
+pymysql==1.1.1
+# Redis 客户端：缓存任务列表
+redis==5.1.0
+# 数据校验：FastAPI 请求/响应模型基于 Pydantic
+pydantic==2.9.2
+# PyMySQL 连接 MySQL 8 加密认证时的依赖
+cryptography==43.0.1
