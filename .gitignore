@@ -7,18 +7,18 @@ __pycache__/
 *.egg-info/
 .DS_Store
 
-# 工作区里的个人文件与其它练习目录，不纳入本仓库
+# 个人文件与商务材料，不进公开仓库
 *.pdf
 *.docx
 *.pptx
 *.jpg
 *.png
 简历_王恒_优化稿.md
+
+# 第三方克隆 / 非本次学习主项目
 blueyard-site/
-canvas-2d-annotate/
 deploy/
 mujoco-learning/
-pixi-2d-annotate/
 semantic-segmentation-editor/
 Shaders_RadianceCascades/
 sse-export-readable/
@@ -26,10 +26,7 @@ sse-images/
 sse-internal/
 SUSTechPOINTS/
 three-cesium-examples/
-threejs-shader-learn/
-webgl-shader-intermediate/
 xtreme1/
 xtreme1-v0.9.1/
 .vscode/
 /package-lock.json
-

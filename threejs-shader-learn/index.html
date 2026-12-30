@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js Shader 学习实验室</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <header class="brand">
+          <h1>Shader Lab</h1>
+          <p>问题 · 答案 · 可运行 Demo</p>
+        </header>
+        <nav id="demo-nav" class="nav"></nav>
+        <footer class="sidebar-foot">
+          <button type="button" id="toggle-qa" class="btn">显示问答</button>
+          <a href="./docs/QA.md" target="_blank" rel="noreferrer">完整 QA.md</a>
+        </footer>
+      </aside>
+      <main class="stage">
+        <div id="canvas-host"></div>
+        <div class="hud">
+          <h2 id="demo-title">—</h2>
+          <p id="demo-desc"></p>
+          <div id="controls" class="controls"></div>
+        </div>
+      </main>
+      <section id="qa-panel" class="qa-panel hidden">
+        <div class="qa-head">
+          <h2>本课问答</h2>
+          <button type="button" id="close-qa" class="btn ghost">关闭</button>
+        </div>
+        <div id="qa-body" class="qa-body"></div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

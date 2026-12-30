@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2D Canvas 矩形框标注</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="toolbar">
+        <h1>2D 矩形框标注</h1>
+        <label class="btn">
+          上传图片
+          <input type="file" id="fileInput" accept="image/*" hidden />
+        </label>
+        <button type="button" id="btnDelete" disabled>删除选中 (Del)</button>
+        <button type="button" id="btnClear">清空全部</button>
+        <button type="button" id="btnExport">导出 JSON</button>
+        <span class="hint">拖拽画框 · 点击选中 · 滚轮缩放 · 空格+拖移平移</span>
+      </header>
+      <main class="stage-wrap">
+        <canvas id="canvas"></canvas>
+      </main>
+      <aside class="sidebar">
+        <h2>标注列表</h2>
+        <ul id="boxList"></ul>
+        <pre id="jsonPreview"></pre>
+      </aside>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
